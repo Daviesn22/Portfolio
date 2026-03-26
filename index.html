@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Portfolio</title>
+      <!-- <link rel="stylesheet" href="./index.css"> -->
+
+      <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+       <style type="text/tailwindcss">
+         .name {
+            @apply text-4xl font-bold pb-5;
+         }
+
+         @media 
+
+         /* bg-[#0b2c5f] */
+    </style>
+   </head>
+   <body>
+      <div class="w-lg-full mx-auto border-2 m-x-auto sm-[470px]">
+      <!-- header -->
+      <header id="index_header">
+
+         <div class="flex justify-between pr-50 pl-55 pb-3 pt-3 bg-gray-900 ">
+            <h2 class="text-gray-400 font-bold" >About<span class="text-yellow-400 font-bold" >Me</span></h2>
+
+            <nav class="compass">
+               <ul class="flex justify-between items-center gap-5 text-gray-400 font-semibold pl-50">
+                  <li class="hover:underline"><a href="#home">HOME</a></li>
+                  <li class="hover:underline"><a href="#about">ABOUT</a></li>
+                  <li class="hover:underline"><a href="#service">SERVICE</a></li>
+                  <li class="hover:underline"><a href="#portfolio">PORTFOLIO</a></li>
+                  <li class="hover:underline"><a href="#resume">RESUME</a></li>
+                  <li class="hover:underline"><a href="#blog">BLOG</a></li>
+                  <li class="hover:underline"><a href="#contact">CONTACT</a></li>
+               </ul>
+            </nav>
+         </div>
+      </header>
+
+
+      <!-- Main section -->
+      <main>
+         <!-- Hero section -->
+         <section id="Home">
+            <div class="flex justify-between items-center px-sm pt-20 pb-10 bg-[#001F3F] text-white pr-50 pl-50">
+               <div class="p-10 mr-60">
+                  <p class="text-yellow-400 pb-5">Hello, Welcome</p>
+
+                  <div>
+                     <h1 class="name">I'm Anderson Coper</h1>
+                     <p class="text-gray-400 pr-5">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus soluta nisi fuga illum a doloremque quaerat ipsum animi perferendis ducimus, autem numquam?
+                     </p>
+                  </div>
+
+                  <button class="bg-yellow-400 text-white  pb-2 pt-2 pl-5 pr-5 mt-5 rounded-[5px]">Contact Us</button>
+               </div>
+
+               <div class="">
+                  <img 
+                     src="./portfolio/assets/images/img.png" class="h-100 w-500 "
+                     alt="loading..."
+                  />
+               </div>
+            </div>
+         </section>
+
+         <!-- second section -->
+         <section id="about">
+            <div class="flex justify-between items-center pr-50 pl-50 pb-25 pt-20 gap-20 bg-gray-900 py-40">
+               <div>
+                  <img class="w-400"
+                     src="./portfolio/assets/images/about.png"
+                     alt="loading..."
+                  />
+               </div>
+               <div class="p-5">
+                  <h2 class="text-white font-semibold pb-10 font-extrabold text-4xl">About <span class="text-yellow-400">Me</span></h2>
+
+                  <p class="text-gray-400 pb-5">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus, pariatur sequi ducimus maxime aperiam magni eius perferendis saepe! Rerum corporis quod doloribus optio!
+                  </p>
+
+                  <p class="text-gray-400 pb-5">
+                     Lorem ipsum dolor sit amet consectetur adipisicing elit. Exercitationem, adipisci?
+                  </p>
+
+                  <button class="bg-yellow-400 p-4 rounded-[4px]">Contact Us</button>
+               </div>
+            </div>
+         </section>
+
+         <!-- third section -->
+         <section id="portfolio">
+            <!-- top part -->
+             <div class="flex flex-col justify-center items-center pl-50 pr-50 pb-20 pt-10 gap-10 bg-gray-900 text-white">
+            <div class="text-center pb-5">
+               <h2 class="pb-10 text-4xl font-extrabold">My <span class="text-yellow-400 text-4xl font-extrabold"> Portfolio</span></h2>
+               <p class="text-gray-400 p-5">
+                  Lorem ipsum dolor, sit amet consectetur adipisicing elit. <br>At placeat dignissimos minima labore enim necessitatibus, voluptates eligendi <br> minus saepe quis, eos numquam!
+               </p>
+            </div>
+
+            <!-- buttom part -->
+            <div class="flex justify-between items-center gap-5">
+               <img class="w-120 h-120"
+                  src="./portfolio/assets/images/big-img.png"
+                  alt="big image"
+               />
+               <div class="grid grid-cols-2 grid-rows-2 aspect-square w-full h-120 max-w-md gap-5 rounded-[5px]">
+               <img
+                  src="./portfolio/assets/images/portfolio-img-1.png" class="w-full h-full object-cover rounded-[5px]"
+                  alt="portfolio 1"
+               />
+               <img
+                  src="./portfolio/assets/images/portfolio-img-2.png" class="w-full h-full object-cover rounded-[5px]"
+                  alt="portfolio 2"
+               />
+               <img
+                  src="./portfolio/assets/images/portfolio-img-3.png" class="w-full h-full object-cover rounded-[5px]"
+                  alt="portfolio 3"
+               />
+               <img
+                  src="./portfolio/assets/images/portfolio-img-4.png" class="w-full h-full object-cover rounded-[5px]"
+                  alt="portfolio 4"
+               />
+               </div>
+            </div>
+            </div>
+         </section>
+
+         <!-- fourth section -->
+         <section id="service">
+            <!-- top part -->
+             <div class="flex flex-col  bg-[#001F3F] text-white">
+            <div class="pl-50 pr-50 pt-10 pb-10">
+               <h2 class="text-4xl font-extrabold pt-15 pr-10 mr-10 pb-5">My  <span class="text-yellow-400 font-extrabold text-4xl">services</span></h2>
+               <p class="pr-100 pt-4 pb-2">
+                  Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                  Molestiae voluptatum totam laudantium eius esse fuga accusamus
+                  magni, consequuntur vel, omnis, voluptates deserunt
+                  necessitatibus vero enim.
+               </p>
+            </div>
+            <!-- buttom part -->
+            <!-- first box -->
+             <div class="flex justify-between items-center pr-50 pl-50 pb-10 pt-10 gap-5">
+            <div class="bg-gray-900 w-180 h-80 rounded-[10px] text-center items-center">
+               <img
+                  src="./portfolio/assets/images/iconsport/speaker.png" class="ml-33 pb-8 pt-8"
+                  alt="first image"
+               />
+               <div>
+                  <h2 class="font-extrabold text-3x1 text-white pb-5">Digital <br> Marketing</h2>
+                  <p class="pr-10 pl-10 text-gray-400">
+                     Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                     Ullam commodi maxime asperiores totam? Sed hic odio
+                     ducimus?
+                  </p>
+               </div>
+            </div>
+
+            <!-- second box -->
+            <div class="bg-gray-900 w-180 h-80 rounded-[10px] text-center items-center">
+               <img
+                  src="./portfolio/assets/images/iconsport/web.png" class="ml-33 pb-8 pt-8"
+                  alt="second image"
+               />
+               <div>
+                  <h2 class="font-extrabold text-3x1 text-white pb-5">Web  <br> Devewlopment</h2>
+                  <p  class="pr-10 pl-10 text-gray-400">
+                     Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                     Ullam commodi maxime asperiores totam? Sed hic odio
+                     ducimus?
+                  </p>
+               </div>
+            </div>
+            <!-- third box -->
+            <div class="bg-gray-900 w-180 h-80 rounded-[10px] text-center items-center">
+               <img
+                  src="./portfolio/assets/images/iconsport/creative.png" class="ml-33 pb-8 pt-8"
+                  alt="third image"
+               />
+               <div>
+                  <h2 class="font-extrabold text-3x1 text-white pb-5">Creative <br> Graphic Design</h2>
+                  <p  class="pr-10 pl-10 text-gray-400">
+                     Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                     Ullam commodi maxime asperiores totam? Sed hic odio
+                     ducimus?
+                  </p>
+               </div>
+            </div>
+            </div>
+            </div>
+         </section>
+
+         <!-- fifth section -->
+         <section>
+            <!-- top part -->
+             <div class="bg-gray-900">
+            <div class="text-gray-400 pl-50 pt-30 pb-20">
+               <h2 class=" font-extrabold text-4xl pb-10">My <span class="text-yellow-400">Experiences</span></h2>
+               <p class="mr-100">
+                  Lorem, ipsum dolor sit amet consectetur adipisicing elit. Perferendis obcaecati <br> magnam, culpa ipsam voluptates ut, illo at animi voluptatum omnis, eveniet sequi.
+               </p>
+            </div>
+
+            <!-- buttom section -->
+             <div class="flex justify-between items-center pr-50 pl-50 pb-10 pt-10 gap-5">
+            <div class="text-gray-400 font-bold text-center pr-5 pl-5 pt-15 pb-15 bg-[#001F3F] rounded-[10px] w-180 h-80">
+               <!-- first card -->
+               <p class="pb-5">June-2002-2020</p>
+
+               <div>
+                  <h2 class="font-extrabold text-2xl text-yellow-400">UX/UI DESIGNER</h2>
+                  <span>Figma</span>
+                  <div>
+                     <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        Possimus officia unde nostrum asperiores inventore
+                        quaerat explicabo. Hic, culpa!
+                     </p>
+                  </div>
+               </div>
+            </div>
+
+            <div class="text-gray-400 font-bold text-center pr-5 pl-5 pt-15 pb-15 bg-[#001F3F] rounded-[10px] w-180 h-80">
+               <!-- second card -->
+               <p class="pb-5">June-2002-2020</p>
+
+               <div>
+                  <h2 class="font-extrabold text-2xl text-yellow-400">Product DESIGNER</h2>
+                  <span>Adobe photoshop</span>
+                  <div>
+                     <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        Possimus officia unde nostrum asperiores inventore
+                        quaerat explicabo. Hic, culpa!
+                     </p>
+                  </div>
+               </div>
+            </div>
+            
+            <div class="text-gray-400 font-bold text-center pr-5 pl-5 pt-15 pb-15 bg-[#001F3F] rounded-[10px] w-180 h-80">
+               <!-- third card -->
+               <p class="pb-5">June-2002-2020</p>
+
+               <div>
+                  <h2 class="font-extrabold text-2xl text-yellow-400">Graphic DESIGNER</h2>
+                  <span>Adobe photoshop</span>
+                  <div>
+                     <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        Possimus officia unde nostrum asperiores inventore
+                        quaerat explicabo. Hic, culpa!
+                     </p>
+                  </div>
+               </div>
+            </div>
+            </div>
+            </div>
+         </section>
+
+         <!-- sixth section -->
+         <section>
+            <div class="justify-center bg-[#001F3F] pt-20 pb-20">
+            <div class="justify-center pt-10 pb-10 pr-50 pl-50">
+               <h2 class="text-gray-400 font-extrabold text-center text-4xl pb-5">Contact <span class="text-yellow-400">Me</span></h2>
+               
+               <p class="text-gray-400 mr-40 ml-40">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae similique sunt ab perferendis nobis ea ex soluta aliquid debitis. Error.
+            </div>
+
+            <div class="flex pr-5 pl-5 pb-5 pt-5 mr-45 ml-45 justify-between ">
+               <!-- contact detials -->
+               <div class="pb-5 pt-10 pr-10 pl-3 mr-5 ml-3 mb-4 mt-4">
+                  <p class="text-gray-400 font-semibold pb-2"> <span class="text-yellow-400">Address</span>_23 s 80 Road, Benedict,ne 68316 United States</p>
+                  <p class="text-gray-400 font-semibold pb-2"> <span class="text-yellow-400">Phone</span>_+01 123 456 789</p>
+                  <p class="text-gray-400 font-semibold pb-2"> <span class="text-yellow-400">Email</span>_abc.xyz@gmail.com</p>
+                  <p class="text-gray-400 font-semibold pb-2"> <span class="text-yellow-400">Website</span>_www.abc.xyz.com</p>
+               </div>
+
+               <!-- form -->
+                <div>
+               <form action="">
+                  <!-- input group -->
+                  <div>
+                     <input type="text" name="name" id="" placeholder="Name" class="pr-3 pl-3 pt-3 pb-3 mb-5 w-80 bg-gray-900 text-white" />
+                  </div>
+                  
+                  <div>
+                     <input type="text" name="message" id="message" placeholder="Message" class="pr-3 pl-3 pt-1 pb-20 mb-5 w-100 h-30 bg-gray-900 text-white"/>
+                  </div>
+                  
+                  <button type="submit" class="bg-yellow-400 p-3 rounded-[5px]">Contact Us</button>
+               </form>
+            </div>
+            </div>
+         </section>
+      </main>
+
+      /* <!-- footer --> */
+      <footer>
+         <div class="bg-[#001F3F]">
+            <div class="items-center pr-50 pl-50 pt-10 pb-10 mr-10 ml-10">
+               <h2 class="text-gray-400 text-center font-extrabold text-4xl pb-5">About <span class="text-yellow-400">Me</span></h2>
+               <p class="text-gray-400 text-center font-bold">
+                  Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                  Blanditiis debitis harum repudiandae aliquid nesciunt qui
+                  assumenda sint nostrum nam dolores.
+               </p>
+            </div>
+
+            <!-- social nav -->
+            <nav class="compass">
+               <ul class="flex justify-center gap-5 pt-5 pb-5">
+                  <li>
+                     <a href="/fb">
+                        <img
+                           src="./portfolio/assets/images/iconsport/fb.png"
+                           alt="www.facebook.com"
+                     /></a>
+                  </li>
+                  <li>
+                     <a href="/twitter">
+                        <img
+                           src="./portfolio/assets/images/iconsport/twitter.png"
+                           alt="www.twitter.com"
+                     /></a>
+                  </li>
+                  <li>
+                     <a href="/linkedin">
+                        <img
+                           src="./portfolio/assets/images/iconsport/linkeIn.png"
+                           alt="www.linkedin.com"
+                     /></a>
+                  </li>
+                  <li>
+                     <a href="/instagram">
+                        <img
+                           src="./portfolio/assets/images/iconsport/instagram.png"
+                           alt="www.instagram.com"
+                     /></a>
+                  </li>
+                  <li>
+                     <a href="/youtube">
+                        <img
+                           src="./portfolio/assets/images/iconsport/youtube.png"
+                           alt="www.youtube.com"
+                     /></a>
+                  </li>
+                  <li>
+                     <a href="/pinterest">
+                        <img
+                           src="./portfolio/assets/images/iconsport/fb.png"
+                           alt="www.pinterest.com"
+                     /></a>
+                  </li>
+               </ul>
+            </nav>
+         </div>
+      </footer>
+      </div>
+   </body>
+</html>
